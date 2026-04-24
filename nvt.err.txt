@@ -1,0 +1,27 @@
+           :-) GROMACS - gmx mdrun, 2023.3-Ubuntu_2023.3_1ubuntu3 (-:
+
+Executable:   /usr/bin/gmx
+Data prefix:  /usr
+Working dir:  /home/victor/practicas/Bioinformatics/Practica5
+Command line:
+  gmx mdrun -deffnm nvt
+
+Compiled SIMD is SSE4.1, but AVX_512 might be faster (see log).
+Reading file nvt.tpr, VERSION 2023.3-Ubuntu_2023.3_1ubuntu3 (single precision)
+Changing nstlist from 10 to 50, rlist from 1 to 1.099
+
+Using 1 MPI thread
+Using 16 OpenMP threads 
+
+starting mdrun 'DEFENSIN ARD1 in water'
+5000 steps,     10.0 ps.
+
+Writing final coordinates.
+
+               Core t (s)   Wall t (s)        (%)
+       Time:      103.091        6.443     1600.0
+                 (ns/day)    (hour/ns)
+Performance:      134.120        0.179
+
+GROMACS reminds you: "The Path Of the Righteous Man is Beset On All Sides With the Iniquities Of the Selfish and the Tyranny Of Evil Men." (Pulp Fiction)
+

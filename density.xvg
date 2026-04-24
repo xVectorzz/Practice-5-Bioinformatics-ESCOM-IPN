@@ -1,0 +1,35 @@
+# This file was created Mon Oct 13 00:51:25 2025
+# Created by:
+#          :-) GROMACS - gmx energy, 2023.3-Ubuntu_2023.3_1ubuntu3 (-:
+# 
+# Executable:   /usr/bin/gmx
+# Data prefix:  /usr
+# Working dir:  /home/victor/practicas/Bioinformatics/Practica5
+# Command line:
+#   gmx energy -f npt.edr -o density.xvg
+# gmx energy is part of G R O M A C S:
+#
+# Gromacs Runs On Most of All Computer Systems
+#
+@    title "GROMACS Energies"
+@    xaxis  label "Time (ps)"
+@    yaxis  label "(kg/m^3)"
+@TYPE xy
+@ view 0.15, 0.15, 0.75, 0.85
+@ legend on
+@ legend box on
+@ legend loctype view
+@ legend 0.78, 0.8
+@ legend length 2
+@ s0 legend "Density"
+    0.000000  970.454834
+    1.000000  1089.815552
+    2.000000  978.207520
+    3.000000  1122.592041
+    4.000000  966.829712
+    5.000000  1119.102295
+    6.000000  996.217590
+    7.000000  1099.921997
+    8.000000  1033.279785
+    9.000000  1039.041382
+   10.000000  1066.777710

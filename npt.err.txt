@@ -1,0 +1,29 @@
+           :-) GROMACS - gmx mdrun, 2023.3-Ubuntu_2023.3_1ubuntu3 (-:
+
+Executable:   /usr/bin/gmx
+Data prefix:  /usr
+Working dir:  /home/victor/practicas/Bioinformatics/Practica5
+Command line:
+  gmx mdrun -deffnm npt
+
+Compiled SIMD is SSE4.1, but AVX_512 might be faster (see log).
+Reading file npt.tpr, VERSION 2023.3-Ubuntu_2023.3_1ubuntu3 (single precision)
+Changing nstlist from 10 to 50, rlist from 1 to 1.098
+
+Using 1 MPI thread
+Using 16 OpenMP threads 
+
+starting mdrun 'DEFENSIN ARD1 in water'
+5000 steps,     10.0 ps.
+
+Step 1201 Pressure scaling more than 1%. This may mean your system is not yet equilibrated. Use of Parrinello-Rahman pressure coupling during equilibration can lead to simulation instability, and is discouraged.
+
+Writing final coordinates.
+
+               Core t (s)   Wall t (s)        (%)
+       Time:      109.655        6.853     1600.0
+                 (ns/day)    (hour/ns)
+Performance:      126.093        0.190
+
+GROMACS reminds you: "Even the *healthy* people move in clouds of cigarette smoke, women straining polyester, men in raggedly cutoffs slathering mayonnaise on foot-long hot dogs. It's as if the hotel were hosting a conference on adult onset diabetes" (Jess Walter)
+

@@ -1,0 +1,35 @@
+# This file was created Mon Oct 13 00:51:25 2025
+# Created by:
+#          :-) GROMACS - gmx energy, 2023.3-Ubuntu_2023.3_1ubuntu3 (-:
+# 
+# Executable:   /usr/bin/gmx
+# Data prefix:  /usr
+# Working dir:  /home/victor/practicas/Bioinformatics/Practica5
+# Command line:
+#   gmx energy -f npt.edr -o pressure.xvg
+# gmx energy is part of G R O M A C S:
+#
+# Gromacs Runs On Most of All Computer Systems
+#
+@    title "GROMACS Energies"
+@    xaxis  label "Time (ps)"
+@    yaxis  label "(bar)"
+@TYPE xy
+@ view 0.15, 0.15, 0.75, 0.85
+@ legend on
+@ legend box on
+@ legend loctype view
+@ legend 0.78, 0.8
+@ legend length 2
+@ s0 legend "Pressure"
+    0.000000  -970.018250
+    1.000000  1400.179321
+    2.000000  -1214.557495
+    3.000000  1612.887085
+    4.000000  -1619.502319
+    5.000000  2014.412964
+    6.000000  -845.744385
+    7.000000  744.298889
+    8.000000  -185.813187
+    9.000000  -431.116608
+   10.000000  -84.021019
